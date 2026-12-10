@@ -1,18 +1,31 @@
-# ai-resume-checker
+# Resume Checker
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+An automated tool that analyzes resumes against job descriptions to evaluate compatibility, identify missing keywords, and provide actionable formatting and content feedback.
 
-A clear, one-to-two sentence description of what the project does, the problem it solves, and its primary goal. 
+## Features
 
-## 🚀 Features
+- **ATS Compatibility Score:** Evaluates how well a resume parses through Applicant Tracking Systems.
+- **Keyword & Skill Matching:** Compares resume content against a target job description to highlight missing hard and soft skills.
+- **Section & Formatting Audit:** Checks for essential sections (Summary, Experience, Education, Skills) and flags layout issues such as tables, headers/footers, or unsupported fonts.
+- **Actionable Feedback:** Provides line-by-line suggestions to strengthen bullet points with measurable metrics and strong action verbs.
 
-*  Implemented a multi-layer binary classification model.
-*  Processed and optimized data pipelines for high-efficiency routing.
-*  Built with an optimized sliding window algorithm to reduce time complexity.
+## Tech Stack
 
-## 💻 Tech Stack
+- **Frontend:** React / Next.js, Tailwind CSS
+- **Backend:** Python (FastAPI / Flask) or Node.js
+- **Parsing & NLP:** `pdfplumber` / `python-docx`, spaCy / OpenAI API
 
-* **Languages:** Python
-* **Libraries & Frameworks:** Pandas, Scikit-learn
-* **Networking/Architecture:** [e.g., TCP/UDP routing concepts, if applicable]
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+) or Python (v3.10+)
+- API Key (if using an LLM-based analyzer)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/username/resume-checker.git](https://github.com/username/resume-checker.git)
+   cd resume-checker
 
