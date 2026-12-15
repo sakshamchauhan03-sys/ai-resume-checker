@@ -15,17 +15,3 @@ An automated tool that analyzes resumes against job descriptions to evaluate com
 - **Backend:** Python (FastAPI / Flask) or Node.js
 - **Parsing & NLP:** `pdfplumber` / `python-docx`, spaCy / OpenAI API
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18+) or Python (v3.10+)
-- API Key (if using an LLM-based analyzer)
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/username/resume-checker.git](https://github.com/username/resume-checker.git)
-   cd resume-checker
-
